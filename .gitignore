@@ -1,0 +1,13 @@
+# Salesforce
+.sfdx/
+
+# Vite cache à la racine
+node_modules/
+vite-project/
+
+# Crash dumps Windows
+*.stackdump
+
+# Fichiers locaux temporaires
+*.pdf
+maquette-*.html
